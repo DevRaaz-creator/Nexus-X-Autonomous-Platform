@@ -1,0 +1,19 @@
+# Dependency Node Packs
+node_modules/
+**/node_modules/
+
+# Python Cache Matrices
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local SQL Databases & Raw Datasets
+nexus_core.db
+**/nexus_core.db
+*.csv
+
+# Vite / React Environmental Elements
+.env
+.env.local
+dist/
+build/
